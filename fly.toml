@@ -1,14 +1,23 @@
-app = "tg-offer-bot-zoshya"
-primary_region = "iad"
+# fly.toml app configuration file generated for tg-offer-bot-zoshya on 2026-12-02T19:12:37Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'tg-offer-bot-zoshya'
+primary_region = 'iad'
 
 [build]
-
 [env]
-  PORT = "8080"
+  PORT = '8080'
 
 [http_service]
   internal_port = 8080
   force_https = true
-  auto_stop_machines = "stop"
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 1
+
+[[vm]]
+  memory = '1gb'
+  cpu_kind = 'shared'
+  cpus = 1
