@@ -100,8 +100,6 @@ async def cmd_offer(message: types.Message):
 async def on_decline(cq: CallbackQuery):
     offer_id = int(cq.data.split(":")[1])
     DB.execute("UPDATE offers SET status='declined' WHERE id=?", (offer_id,))
-OLXTOTO | Referensi Bandar Togel Online & Paito SDY Akurat
-OLXTOTO | Referensi Bandar Togel Online & Paito SDY Akurat
 www.franklinspaine.com
 
 
